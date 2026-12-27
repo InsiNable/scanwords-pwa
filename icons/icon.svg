@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+  <rect width="108" height="108" fill="#F5EFE0" />
+  <!-- 3x3 scanword grid motif -->
+  <path fill="#26231F" d="M20,20 L88,20 L88,88 L20,88 Z" />
+  <!-- Clue cells (warm paper accent) -->
+  <path fill="#D9C79E" d="M23.5,23.5 L42.5,23.5 L42.5,42.5 L23.5,42.5 Z" />
+  <path fill="#D9C79E" d="M65.5,65.5 L84.5,65.5 L84.5,84.5 L65.5,84.5 Z" />
+  <!-- White letter cells -->
+  <path fill="#FFFDF7" d="M44.5,23.5 L63.5,23.5 L63.5,42.5 L44.5,42.5 Z" />
+  <path fill="#FFFDF7" d="M65.5,23.5 L84.5,23.5 L84.5,42.5 L65.5,42.5 Z" />
+  <path fill="#FFFDF7" d="M23.5,44.5 L42.5,44.5 L42.5,63.5 L23.5,63.5 Z" />
+  <path fill="#FFFDF7" d="M44.5,44.5 L63.5,44.5 L63.5,63.5 L44.5,63.5 Z" />
+  <path fill="#FFFDF7" d="M65.5,44.5 L84.5,44.5 L84.5,63.5 L65.5,63.5 Z" />
+  <path fill="#FFFDF7" d="M23.5,65.5 L42.5,65.5 L42.5,84.5 L23.5,84.5 Z" />
+  <path fill="#FFFDF7" d="M44.5,65.5 L63.5,65.5 L63.5,84.5 L44.5,84.5 Z" />
+  <!-- Arrow from top-left clue cell pointing right -->
+  <path fill="#2B5B84" d="M27.5,31.8 L40.5,31.8 L40.5,28.8 L46.5,33 L40.5,37.2 L40.5,34.2 L27.5,34.2 Z" />
+  <!-- Stylized letter 'С' in center cell -->
+  <path fill="#2B5B84" d="M58.5,50 C57.2,48.8 55.6,48.2 53.8,48.2 C50.1,48.2 47.4,50.7 47.4,54 C47.4,57.3 50.1,59.8 53.8,59.8 C55.6,59.8 57.2,59.2 58.5,58 L56.9,56.1 C56,56.9 55,57.3 53.9,57.3 C51.6,57.3 50.1,55.9 50.1,54 C50.1,52.1 51.6,50.7 53.9,50.7 C55,50.7 56,51.1 56.9,51.9 Z" />
+</svg>
