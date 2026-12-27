@@ -1,0 +1,21 @@
+{
+  "name": "scanword-pwa",
+  "version": "0.4.3",
+  "private": true,
+  "type": "module",
+  "description": "100% оффлайн FOSS PWA-приложение «Сканворды» для iOS, Android и ПК",
+  "license": "GPL-3.0-or-later",
+  "scripts": {
+    "prepare-assets": "node scripts/prepare-assets.mjs",
+    "dev": "vite",
+    "build": "node scripts/prepare-assets.mjs && tsc --noEmit && vite build && node scripts/build-sw.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.2.4"
+  }
+}

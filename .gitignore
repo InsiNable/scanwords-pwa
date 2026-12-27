@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.vite/
+*.local
+AGENT_GUIDE.md
+
